@@ -15,6 +15,18 @@ PNPM workspace (apps + libs) for a small NestJS microservices setup:
 - pnpm
 - Docker (optional, for Redis)
 
+## Setup
+
+Create local env files from the templates:
+
+```bash
+cp apps/api-gateway/.env.example apps/api-gateway/.env
+cp apps/auth-service/.env.example apps/auth-service/.env
+cp apps/profile-service/.env.example apps/profile-service/.env
+```
+
+Then edit the `.env` files as needed (e.g. `DATABASE_URL`, `JWT_SECRET`).
+
 ## Install
 
 ```bash
