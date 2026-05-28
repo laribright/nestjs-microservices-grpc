@@ -9,6 +9,13 @@ PNPM workspace (apps + libs) for a small NestJS microservices setup:
 
 `docker-compose.yml` provides a local Redis instance.
 
+## Social links
+
+- YouTube: https://youtube.com/@codewithlari
+- LinkedIn: https://www.linkedin.com/in/laribright/
+- X (Twitter): https://x.com/bright_alaribe
+- Work with me (Upwork): https://www.upwork.com/freelancers/~016c7cd93faaf92ad2
+
 ## Prerequisites
 
 - Node.js
